@@ -1,4 +1,4 @@
-# praktikum-iterasi-prompt-llm# Praktikum Iterasi & Optimasi Prompt LLM (Kasus A)
+Praktikum Iterasi & Optimasi Prompt LLM (Kasus A)
 
 - **Nama:** Muhammad Miftahul Khoir
 - **NIM:** 312310523
